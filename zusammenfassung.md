@@ -15,4 +15,5 @@ Der Standardbranch heißt meist "main" oder "master".
 
 ## 4. Merge & Rebase
 - git merge: Branches zusammenführen
+- git rebase: Commits neu aufsetzen
 - Konflikte müssen manuell gelöst werden
