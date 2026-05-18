@@ -7,3 +7,7 @@ Git wurde von Linus Torvalds entwickelt.
 ## 2. Wichtige Befehle
 - git init: Repository erstellen
 - git clone: Repository klonen
+
+## 3. Branches
+Branches ermöglichen paralleles Arbeiten.
+Der Standardbranch heißt meist "main" oder "master".
