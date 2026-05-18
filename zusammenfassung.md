@@ -9,5 +9,6 @@ Git wurde von Linus Torvalds entwickelt.
 - git clone: Repository klonen
 
 ## 3. Branches
+Ein Branch ist ein unabhängiger Entwicklungszweig.
 Branches ermöglichen paralleles Arbeiten.
 Der Standardbranch heißt meist "main" oder "master".
