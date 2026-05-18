@@ -1,8 +1,8 @@
 # Zusammenfassung: Git Grundlagen
 
 ## 1. Was ist Git?
-Git ist ein verteiltes Versionskontrollsystem zur Verwaltung von Quellcode.
-Git wurde von Linus Torvalds entwickelt.
+Git ist ein kostenloses, verteiltes Versionskontrollsystem.
+Git wurde 2005 von Linus Torvalds entwickelt.
 
 ## 2. Wichtige Befehle
 - git init: Repository erstellen
@@ -12,3 +12,7 @@ Git wurde von Linus Torvalds entwickelt.
 Ein Branch ist ein unabhängiger Entwicklungszweig.
 Branches ermöglichen paralleles Arbeiten.
 Der Standardbranch heißt meist "main" oder "master".
+
+## 4. Merge & Rebase
+- git merge: Branches zusammenführen
+- Konflikte müssen manuell gelöst werden
